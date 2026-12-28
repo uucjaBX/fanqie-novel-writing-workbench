@@ -1,0 +1,16 @@
+{
+  "title": "样例连载项目",
+  "genre": "都市 / 悬疑",
+  "characters": [
+    {"name": "林默", "role": "主角", "location": "旧城区", "status": "调查中"},
+    {"name": "陈岚", "role": "搭档", "location": "旧城区", "status": "协助"}
+  ],
+  "foreshadows": [
+    {"id": "F-01", "desc": "丢失的钥匙", "planted_at": 1, "status": "待回收"},
+    {"id": "F-02", "desc": "陌生来电", "planted_at": 3, "status": "待回收"}
+  ],
+  "chapters": [
+    {"no": 1, "title": "雨夜", "summary": "主角接到委托"},
+    {"no": 2, "title": "旧址", "summary": "发现钥匙线索"}
+  ]
+}
